@@ -3,3 +3,5 @@ file 2
 edit di feature
 
 edit di feature 2
+
+saya mengubah file 2 di capstone 2
